@@ -1,0 +1,474 @@
+pr_number,title,author,merged_at,CR_Passed,CHECKS_PASSED
+56221,Clarify configuration warning when recreating entity IDs,NoRi2909,2026-11-28T15:30:59Z,True,True
+56223,Update dependency @types/node to v24.19.4,renovate[bot],2026-11-28T15:38:23Z,True,True
+56220,Update dependency @lezer/common to v1.5.7,renovate[bot],2026-11-28T15:28:07Z,True,True
+56222,Update dependency @types/leaflet to v1.9.23,renovate[bot],2026-11-28T15:27:26Z,True,True
+56228,Update vitest monorepo to v5.1.2,renovate[bot],2026-11-28T15:25:33Z,True,True
+56229,Update dependency @html-eslint/eslint-plugin to v0.69.0,renovate[bot],2026-11-28T15:24:24Z,True,True
+56219,Update CodeMirror,renovate[bot],2026-11-28T13:53:07Z,True,True
+56201,Update dependency @rspack/core to v2.3.4,renovate[bot],2026-11-27T12:22:52Z,True,True
+56205,Show Home Assistant Link as the title of the signed out Link page,lazerg,2026-11-27T12:37:28Z,True,True
+56200,Show the device tooltip when hovering a name in the energy devices chart,MindFreeze,2026-11-27T10:09:01Z,True,True
+56198,Add a Dismiss all button to energy meter suggestions,MindFreeze,2026-11-27T09:38:14Z,True,True
+56192,Only add the entity name to energy devices when it tells them apart,lazerg,2026-11-27T06:40:37Z,True,True
+56193,Update dependency @versatiles/style to v9.1.2,renovate[bot],2026-11-27T06:32:13Z,True,True
+56194,Update dependency marked to v18.3.0,renovate[bot],2026-11-27T06:32:22Z,True,True
+56176,Remove clicking the title to enlarge the more info dialog,wendevlin,2026-11-26T14:24:22Z,True,True
+56190,Use `ha-control-select-menu` for the run picker on the assist debug page,jpbede,2026-11-27T06:35:23Z,True,True
+56195,Update sensor entity constants,github-actions[bot],2026-11-27T06:56:21Z,True,True
+56187,Update dependency typescript-eslint to v8.74.0,renovate[bot],2026-11-26T18:25:41Z,True,True
+56186,Add a button to enlarge the card and badge editors,wendevlin,2026-11-26T18:31:42Z,True,True
+56209,Keep the startup details dialog at a fixed height,darkrain-nl,2026-11-27T18:46:03Z,True,True
+55994,Timer progress bar tile card feature,Jump-333,2026-11-26T17:59:31Z,True,True
+56088,Show when backup retention is paused for a location,matthiasdebaat,2026-11-25T21:17:04Z,True,True
+56139,Show the connection error when logged out and the server is offline,piitaya,2026-11-25T17:44:24Z,True,True
+56147,Fix integration names and toast overlap in startup details,piitaya,2026-11-26T11:24:42Z,True,True
+56150,Give the tile icon's action its whole 48px area again,martin-s-a,2026-11-26T11:17:00Z,True,True
+56151,2026.12 beta - Fix add integration search focus,darkrain-nl,2026-11-26T08:50:18Z,True,True
+56153,Show Home Assistant Link label on WebRTC in camera stream info,balloobbot,2026-11-26T10:22:33Z,True,True
+56156,Restore dismissed energy meter suggestions,erwindouna,2026-11-26T06:50:29Z,True,True
+56165,Fix the Bluetooth adapter count on the dashboard,wendevlin,2026-11-26T10:23:46Z,True,True
+56181,Fix rows value bubble cut off in the card size editor,piitaya,2026-11-26T14:02:15Z,True,True
+56182,Swipe to open or close the tilt of tilt-only covers,piitaya,2026-11-26T15:52:40Z,True,True
+56184,Remove two marketplace tests that only cover helpers,wendevlin,2026-11-26T14:19:51Z,True,True
+56183,Only offer the tab's categories in the Marketplace filter,wendevlin,2026-11-26T15:54:08Z,True,True
+56185,Load Marketplace category icons only when they are shown,wendevlin,2026-11-26T15:08:32Z,True,True
+56173,Draw the slats of tilt-only covers from their state,bramkragten,2026-11-26T14:19:20Z,True,True
+56141,Make the image more info as wide as its picture fits,wendevlin,2026-11-26T11:39:59Z,True,True
+56161,Group intl-messageformat with formatjs packages in Renovate,MindFreeze,2026-11-26T10:14:18Z,True,True
+56142,Add a skill for browser checks and pull request screenshots,timmo001,2026-11-26T09:02:30Z,True,True
+56163,Don't set the max value when a circular slider is removed during a drag,martin-s-a,2026-11-26T09:49:11Z,True,True
+56097,Cap the bar width in the statistics graph,magicdude4eva,2026-11-26T06:04:49Z,True,True
+56160,Update dependency memoize-one to v7,renovate[bot],2026-11-26T06:32:21Z,True,True
+56158,Update dependency @versatiles/style to v9.1.1,renovate[bot],2026-11-26T06:32:29Z,True,True
+56148,Show the entity's value in number controls after the device puts it back,martin-s-a,2026-11-26T06:44:13Z,True,True
+56149,Keep the color wheel drawn when only the cold white value is set,martin-s-a,2026-11-26T05:52:13Z,True,True
+55130,Show integration categories in the Marketplace,frenck,2026-11-25T15:07:14Z,True,True
+53641,Add network health page to ZHA panel,hoizi89,2026-11-24T14:32:41Z,True,True
+56132,Send slider keyboard changes when focus leaves before the key is released,martin-s-a,2026-11-25T13:57:09Z,True,True
+56140,Save the add dialog's Browse by choice only from its chip,piitaya,2026-11-25T14:31:24Z,True,True
+55125,"Add device or integration dialog with categories, brands and search",frenck,2026-11-25T14:05:33Z,True,True
+56137,Move the camera microphone row height to its more info,wendevlin,2026-11-25T14:10:19Z,True,True
+56099,Add timer list card and more info dialog,balloob,2026-11-25T14:29:57Z,True,True
+56134,Keep the startup toast usable while a dialog is open,wendevlin,2026-11-25T14:33:43Z,True,True
+54351,Add address search to location selector,Suryeah,2026-11-25T14:49:56Z,True,True
+56138,Update pnpm to v12.23.0,renovate[bot],2026-11-25T14:57:18Z,True,True
+56124,Show the debug logging option on the page of an integration that is not set up,gjohansson-ST,2026-11-25T13:10:06Z,True,True
+55986,Pick the automation sidebar from the row that opened it,maartenla,2026-11-25T12:52:14Z,True,True
+56111,Translate automation validation errors and show them at more fields,wendevlin,2026-11-25T11:15:01Z,True,True
+55830,Show automation validation errors on the rows they belong to,wendevlin,2026-11-25T10:08:50Z,True,True
+56093,Allow requiring client certificates in Link remote connection,javitonino,2026-11-25T09:45:20Z,True,True
+56109,Make the camera more info as wide as its picture fits,wendevlin,2026-11-25T09:48:36Z,True,True
+56127,Reset the circular slider when a touch is cancelled after a press,martin-s-a,2026-11-25T08:08:05Z,True,True
+56129,Fix light card errors when dragging the slider of an unknown light,martin-s-a,2026-11-25T08:22:16Z,True,True
+56118,Read localize from the filters' i18n context,maartenla,2026-11-25T08:33:42Z,True,True
+56000,Draw the power sources graph zero line above all series,MindFreeze,2026-11-25T08:39:58Z,True,True
+56131,Keep short timeline state changes from merging into neighbours of the same state,MindFreeze,2026-11-25T08:42:44Z,True,True
+56122,Only fire circular slider changing events when the stepped value changes,martin-s-a,2026-11-25T06:47:56Z,True,True
+56090,Use the open tilt position and slat angles of covers,piitaya,2026-11-25T07:30:18Z,True,True
+56128,Update dependency lint-staged to v17.6.2,renovate[bot],2026-11-25T07:39:32Z,True,True
+56089,Make one slanted wave the default skeleton effect,timmo001,2026-11-25T07:49:24Z,True,True
+56082,Move database calculate into card,erwindouna,2026-11-25T07:52:17Z,True,True
+56123,Add a serial number column to the devices table,frenck,2026-11-25T06:42:24Z,True,True
+56121,Add bulk delete to the automations and scripts lists,frenck,2026-11-25T06:46:36Z,True,True
+56114,Flatten the Status filter on the entities page,timmo001,2026-11-25T06:50:09Z,True,True
+56116,Keep the sidebar from shifting after closing notifications,wendevlin,2026-11-25T05:39:52Z,True,True
+56120,Fix area card memoization perf,karwosts,2026-11-25T05:41:04Z,True,True
+56108,Keep the camera picture in view when zooming and loading,wendevlin,2026-11-24T15:17:56Z,True,True
+56063,Keep toast buttons usable while a modal dialog is open,balloob,2026-11-24T14:52:41Z,True,True
+56086,Change cover state color to blue,piitaya,2026-11-24T09:08:27Z,True,True
+55987,Finish the Matter add-device dialog after recommissioning a known device,amikofalvy,2026-11-24T06:08:47Z,True,True
+55957,Start an optional Kelvin value inside the targeted lights' range,Hadatko,2026-11-24T05:53:46Z,True,True
+56079,Fix cut-off emergency kit description in backup dialogs,wendevlin,2026-11-23T22:10:45Z,True,True
+56095,Update babel monorepo to v8.1.3,renovate[bot],2026-11-23T22:53:32Z,True,True
+56083,Announce the state of network graph toggle buttons,jbouwh,2026-11-23T18:49:51Z,True,True
+56087,Hide the history panel zoom bar until the charts are zoomed,MindFreeze,2026-11-23T15:52:17Z,True,True
+56084,Update pnpm to v12.22.0,renovate[bot],2026-11-23T14:34:33Z,True,True
+56081,Give chart control buttons a square frame and highlight,jbouwh,2026-11-23T14:37:21Z,True,True
+56013,Add a camera player with its own controls to the more info,wendevlin,2026-11-23T13:16:11Z,True,True
+55871,Drag picture elements placed from the right or bottom,RaHehl,2026-11-23T13:17:35Z,True,True
+56080,Remove cost_adjustment_day from the grid net cost test,lexpostma,2026-11-23T13:40:26Z,True,True
+55882,Keep the Marketplace name out of translations,maartenla,2026-11-23T12:01:18Z,True,True
+55962,Use the latest arguments for throttle's trailing call,raman325,2026-11-23T12:21:01Z,True,True
+56077,Make switches and buttons follow custom theme colors,wendevlin,2026-11-23T12:32:46Z,True,True
+55975,Resume suspended reconnects when WebView wake events are missing,g2ti98fl6zs023is,2026-11-23T12:41:10Z,True,True
+56039,Refresh related filters after an edit and keep broken helpers in filters,lexpostma,2026-11-23T12:46:32Z,True,True
+53992,Add dynamic period cost indicator chip to Energy Usage Graph,kdvlr,2026-11-23T12:52:27Z,True,True
+55969,Return null from parseAspectRatio for unhandled formats,raman325,2026-11-23T11:10:42Z,True,True
+55765,Keep the radius when editing a location selector's coordinates,flixlix,2026-11-23T11:13:40Z,True,True
+56075,Pin home-assistant/actions to the 2026.11.0 tag,sairon,2026-11-23T10:05:41Z,True,True
+56041,Announce partly selected list options to screen readers,lexpostma,2026-11-23T10:07:14Z,True,True
+56072,Don't hold the launch screen when the first panel redirects,timmo001,2026-11-23T10:41:53Z,True,True
+56029,Stop the user badge from updating on every state change,benv666,2026-11-23T10:53:08Z,True,True
+55966,Accept a single visibility condition mapping in dropInvalidConditions,raman325,2026-11-23T10:53:40Z,True,True
+56051,Translate attribute values of groups with their members,gjohansson-ST,2026-11-23T09:09:01Z,True,True
+56073,Fix history graph holding a stale value after a burst of readings,MindFreeze,2026-11-23T09:12:12Z,True,True
+56074,Update dependency @lezer/common to v1.5.6,renovate[bot],2026-11-23T09:26:38Z,True,True
+56069,Update release-drafter/release-drafter action to v7.11.0,renovate[bot],2026-11-23T06:20:20Z,True,True
+56050,Update formatjs,renovate[bot],2026-11-23T06:22:28Z,True,True
+56059,Sort solar forecast points by time,lazerg,2026-11-23T06:32:21Z,True,True
+56065,Update dependency github/gh-actions-lock to v0.5.1,renovate[bot],2026-11-23T05:52:59Z,True,True
+56066,Update home-assistant/actions digest to 07f46fd,renovate[bot],2026-11-23T05:53:15Z,True,True
+56067,Update peter-evans/create-pull-request action to v8.1.3,renovate[bot],2026-11-23T05:53:40Z,True,True
+55885,MCP: change AI agent to AI app,c0ffeeca7,2026-11-12T15:25:50Z,True,True
+56057,Update dependency github/gh-actions-lock to v0.5.0,renovate[bot],2026-11-22T09:34:02Z,True,True
+56056,Update dependency @webcomponents/scoped-custom-element-registry to v0.0.11,renovate[bot],2026-11-22T06:18:20Z,True,True
+56053,Update vitest monorepo to v5.1.1,renovate[bot],2026-11-21T12:27:03Z,True,True
+56043,Don't animate camera image spinners while off-screen,mishahawthorn,2026-11-20T09:45:14Z,True,True
+56047,Update dependency maplibre-gl to v6.19.0,renovate[bot],2026-11-20T15:29:26Z,True,True
+56049,Update dependency intl-messageformat to v12.2.0,renovate[bot],2026-11-20T15:29:36Z,True,True
+56030,Add hac-spinner and name loading spinners for screen readers,wendevlin,2026-11-20T14:38:20Z,True,True
+56042,Announce the selected button in ha-button-toggle-group,lexpostma,2026-11-20T09:35:25Z,True,True
+56038,Disable Corepack download prompt in devcontainer,cnotin,2026-11-20T11:34:06Z,True,True
+56032,Nest the Status filter options in pairs and tick the areas of a ticked floor,lexpostma,2026-11-20T09:24:31Z,True,True
+56045,Update dependency @rspack/core to v2.3.3,renovate[bot],2026-11-20T09:36:39Z,True,True
+56036,Update dependency typescript-eslint to v8.73.0,renovate[bot],2026-11-20T06:23:47Z,True,True
+56033,Update dependency browserslist to v4.29.6,renovate[bot],2026-11-19T19:38:17Z,True,True
+56034,Update dependency marked to v18.2.1,renovate[bot],2026-11-19T19:38:24Z,True,True
+56031,Update dependency home-assistant-js-websocket to v9.9.0,renovate[bot],2026-11-19T18:25:44Z,True,True
+56027,Expose label menu checked state to screen readers,wendevlin,2026-11-19T16:07:43Z,True,True
+56025,Show the energy collection key prefix in the card editors,bramkragten,2026-11-19T16:26:59Z,True,True
+56024,Exclude states after the selected end from history export,MindFreeze,2026-11-19T16:31:00Z,True,True
+56023,Add ha-list-item-switch for settings rows with a switch,bramkragten,2026-11-19T15:06:08Z,True,True
+55735,Suggest energy meters that aren't configured,erwindouna,2026-11-19T15:18:47Z,True,True
+56011,Fix outdated demo themes,bramkragten,2026-11-19T12:17:22Z,True,True
+56015,Give data table selection checkboxes an accessible name,wendevlin,2026-11-19T14:10:57Z,True,True
+56005,Make the onboarding location search usable with a screen reader,maartenla,2026-11-19T14:11:39Z,True,True
+56003,Give dialogs an accessible name for screen readers,maartenla,2026-11-19T14:11:56Z,True,True
+56019,Give automation editor checkboxes an accessible name,wendevlin,2026-11-19T14:27:30Z,True,True
+56017,Simplify the onboarding location announcements,bramkragten,2026-11-19T14:27:57Z,True,True
+56022,Give dashboard and to-do controls an accessible name,wendevlin,2026-11-19T14:41:44Z,True,True
+55887,Stop camera streams right away when hidden in the companion apps,bramkragten,2026-11-16T12:29:34Z,True,True
+56007,Label unlabelled icon buttons,maartenla,2026-11-19T13:18:40Z,True,True
+56006,Make card picker tiles keyboard and screen reader accessible,maartenla,2026-11-19T13:20:54Z,True,True
+56004,Move header controls out of card headings,maartenla,2026-11-19T13:31:57Z,True,True
+56014,Give settings switches an accessible name,wendevlin,2026-11-19T13:50:43Z,True,True
+55914,Align MQTT subscribe card width with other cards,jbouwh,2026-11-15T06:34:14Z,True,True
+55687,Fix getWeatherExtrema when either is 0°,silamon,2026-11-15T15:19:51Z,True,True
+56010,Make the demo dashboard editors work,bramkragten,2026-11-19T12:14:38Z,True,True
+56002,Put the mobile tab bar after the page content in focus order,maartenla,2026-11-19T12:49:38Z,True,True
+55231,Rebrand Home Assistant Cloud to Home Assistant Link,timmo001,2026-11-19T11:54:51Z,True,True
+55958,Show the integration type in the entity type list,piitaya,2026-11-19T10:00:52Z,True,True
+55999,Give the onboarding welcome cards a button role,chanellebingham,2026-11-19T09:45:17Z,True,True
+55993,Move dragged network graph nodes without layout animation,jbouwh,2026-11-19T09:55:23Z,True,True
+55989,Recover from a used or expired auth callback URL,MindFreeze,2026-11-19T06:03:20Z,True,True
+55954,Add the link My redirect for Home Assistant Link,bramkragten,2026-11-18T19:13:33Z,True,True
+55995,Update dependency lint-staged to v17.6.1,renovate[bot],2026-11-18T19:20:35Z,True,True
+55992,Update dependency barcode-detector to v3.2.4,renovate[bot],2026-11-18T15:38:28Z,True,True
+55388,Show update release notes messages in the more info dialog,jpbede,2026-11-18T05:47:55Z,True,True
+55982,Move database analyze to the Storage page toolbar,erwindouna,2026-11-18T05:10:48Z,True,True
+55981,Show integration icons in the startup details,erwindouna,2026-11-17T13:10:46Z,True,True
+55973,Transliterate Cyrillic х as kh in slugify,raman325,2026-11-17T06:03:23Z,True,True
+55974,Show the next unit in bytesToString when rounding reaches it,raman325,2026-11-17T06:05:06Z,True,True
+55967,Uppercase first letters outside the BMP in capitalizeFirstLetter,raman325,2026-11-17T06:06:28Z,True,True
+55970,Parse animation duration units regardless of case,raman325,2026-11-17T06:07:55Z,True,True
+55971,Ignore unparsable date query params,raman325,2026-11-17T07:08:18Z,True,True
+55965,Quote CSV values that contain line breaks,raman325,2026-11-17T07:08:57Z,True,True
+55972,Fix IP address validation for leading zeros and embedded IPv4,raman325,2026-11-17T07:13:02Z,True,True
+55964,Fix groupBy for keys that exist on Object.prototype,raman325,2026-11-17T08:28:37Z,True,True
+55968,Limit fraction digits in formatNumber to what Intl supports,raman325,2026-11-17T10:31:47Z,True,True
+55963,Call debounce immediately on the first call after cancel,raman325,2026-11-17T10:53:07Z,True,True
+55979,"Revert ""Let users hide entities from the maintenance page (#55610)""",maartenla,2026-11-17T11:27:03Z,True,True
+55959,Fix automation editor crash when a condition row holds a service action,farmio,2026-11-17T10:29:29Z,True,True
+55834,Show startup progress while Home Assistant starts,erwindouna,2026-11-17T10:39:37Z,True,True
+55951,"Change ""Power sources (graph)"" to ""Power profile (graph)""",NoRi2909,2026-11-17T06:19:00Z,True,True
+55472,Add range selection and highlight to charts,piitaya,2026-11-17T07:50:22Z,True,True
+55713,Allow selecting a sensor for battery capacity,thomasvt1,2026-11-17T06:07:41Z,True,True
+55978,Update pnpm to v12.21.0,renovate[bot],2026-11-17T06:31:12Z,True,True
+55977,Update dependency eslint to v10.15.0,renovate[bot],2026-11-17T06:00:22Z,True,True
+55976,Update Playwright,renovate[bot],2026-11-17T06:00:38Z,True,True
+55659,Add database usage card to the storage page,erwindouna,2026-11-16T20:21:36Z,True,True
+55947,Use each light's Kelvin range in the service color temperature slider,Hadatko,2026-11-16T18:04:08Z,True,True
+55956,Update dependency serve to v14.2.8,renovate[bot],2026-11-16T18:33:49Z,True,True
+55908,Fix history graph gaps after unavailable or inactive periods,MindFreeze,2026-11-16T15:12:50Z,True,True
+55883,Remove unused cost_adjustment_day from grid sources,MindFreeze,2026-11-16T15:14:56Z,True,True
+55952,Only fetch 4 thumbnails concurrently,starkillerOG,2026-11-16T14:26:04Z,True,True
+55930,Allow theming timeline colors of custom states,MindFreeze,2026-11-16T13:40:02Z,True,True
+55913,Count camera favorites as two slots in common controls,balloob,2026-11-16T13:44:25Z,True,True
+55903,Don't count light groups in the home summary when their lights are counted,tmilnthorp,2026-11-16T12:08:05Z,True,True
+55942,Keep the ha-ripple press while it is still active,j4n-e4t,2026-11-16T12:29:17Z,True,True
+55953,Ignore outdated HLS starts and fetch a fresh stream URL on restart,bramkragten,2026-11-16T12:51:15Z,True,True
+55950,Read formatjs locale data from the new IIFE wrapper,maartenla,2026-11-16T11:01:43Z,True,True
+55875,Update formatjs,renovate[bot],2026-11-16T11:12:55Z,True,True
+55890,Fix more info opening when releasing outside an entity row control,cpruijsen,2026-11-16T11:15:58Z,True,True
+55614,Redesign the cover more-info dialog,piitaya,2026-11-16T11:36:52Z,True,True
+55949,Keep config navigation rows named on older Android WebViews,wendevlin,2026-11-16T10:39:01Z,True,True
+55897,Show previous values below current ones in the energy Totals table,sadilek,2026-11-16T10:40:45Z,True,True
+55943,circular slider: disable keyboard input when disabled,HugoPeters1024,2026-11-16T09:35:39Z,True,True
+55935,Expose color helpers to custom cards,timlaing,2026-11-16T09:37:14Z,True,True
+55672,Share one base class across the home summary panels,maartenla,2026-11-16T09:00:23Z,False,True
+55808,Keep dragged nodes in place in network graphs,jbouwh,2026-11-16T08:02:32Z,True,True
+55941,Update dependency jsdom to v31.0.1,renovate[bot],2026-11-16T08:30:02Z,True,True
+55940,Update dependency @codemirror/lint to v6.9.8,renovate[bot],2026-11-16T08:38:27Z,True,True
+55929,Restore missing mobile tooltips,karwosts,2026-11-16T08:50:33Z,True,True
+55934,Fix horizontal scroll on the backup location page on narrow screens,cpruijsen,2026-11-16T06:52:28Z,True,True
+55938,Update github/codeql-action action to v4.39.3,renovate[bot],2026-11-16T05:14:34Z,True,True
+55933,Update dependency fullcalendar to v7.1.5,renovate[bot],2026-11-16T05:15:28Z,True,True
+55606,Edit batteries measured per direction,MindFreeze,2026-11-15T20:22:40Z,True,True
+55921,Fix targetless media selector,karwosts,2026-11-15T06:34:09Z,True,True
+55926,Update dependency glob to v14.0.6,renovate[bot],2026-11-15T13:24:40Z,True,True
+55925,Update dependency @rslib/core to v1.0.7,renovate[bot],2026-11-15T13:24:48Z,True,True
+55876,Marquee RTL support,yosilevy,2026-11-15T12:49:45Z,True,True
+55924,Show Day of Week on Energy Period Selector card,TCWORLD,2026-11-15T12:52:27Z,True,True
+55879,Use theme colours on the Cast receiver launch screen,pyle,2026-11-15T08:34:10Z,True,True
+55923,Update dependency prettier to v3.10.1,renovate[bot],2026-11-15T08:13:12Z,True,True
+55849,Pass callWS to getExtendedEntityRegistryEntry,MindFreeze,2026-11-15T08:19:18Z,True,True
+55848,Fix the category filter scope round-trip and the navigation path registries consumer,MindFreeze,2026-11-15T08:23:07Z,True,True
+55851,Drop the hass-shaped context from the security alerts editor,MindFreeze,2026-11-15T08:23:45Z,True,True
+55604,Use measured battery flows on the energy dashboard,MindFreeze,2026-11-15T08:48:15Z,True,True
+55922,Update pnpm to v12.20.0,renovate[bot],2026-11-15T08:03:20Z,True,True
+55918,Update dependency glob to v14.0.5,renovate[bot],2026-11-15T06:24:53Z,True,True
+55919,Update dependency tar to v7.5.23,renovate[bot],2026-11-15T06:25:06Z,True,True
+55920,Update dependency maplibre-gl to v6.18.0,renovate[bot],2026-11-15T06:25:15Z,True,True
+55917,Update babel monorepo to v8.1.2,renovate[bot],2026-11-15T06:25:23Z,True,True
+55909,Update tsparticles to v4.5.4,renovate[bot],2026-11-14T18:15:18Z,True,True
+55910,Update dependency prettier to v3.10.0,renovate[bot],2026-11-14T18:15:43Z,True,True
+55906,Update dependency vite to v8.3.8,renovate[bot],2026-11-14T06:55:56Z,True,True
+55899,Update dependency @rspack/core to v2.3.2,renovate[bot],2026-11-13T15:11:22Z,True,True
+55884,Fix favorites centering in the more info dialog,piitaya,2026-11-12T15:26:26Z,True,True
+55886,Fix legends fitting as narrow in the card editor preview,MindFreeze,2026-11-13T13:28:16Z,True,True
+54863,Refresh the ingress session when the app panel becomes visible,ickeundso,2026-11-13T06:07:01Z,True,True
+55894,Update dependency marked to v18.2.0,renovate[bot],2026-11-13T06:22:28Z,True,True
+55893,Update dependency @versatiles/style to v9.1.0,renovate[bot],2026-11-13T06:22:32Z,True,True
+55802,Offer a blueprint's trigger IDs in Triggered by conditions,danrspencer,2026-11-13T06:26:49Z,True,True
+55891,Update dependency typescript-eslint to v8.72.2,renovate[bot],2026-11-13T05:54:11Z,True,True
+55892,Update Node.js to v24.22.3,renovate[bot],2026-11-13T05:54:27Z,True,True
+55826,Allow a few pixels of finger movement in the action handler,Zedas030,2026-11-11T21:51:15Z,True,True
+55869,Fix Matter add device dialog stuck on the spinner,bramkragten,2026-11-12T06:12:21Z,True,True
+55863,"Make ""Don't show again"" a checkbox on the browser warning",maartenla,2026-11-12T08:48:18Z,True,True
+55829,Let browsers below the legacy floor continue at their own risk,maartenla,2026-11-10T15:53:25Z,True,True
+55707,Keep the demo launch screen from pushing the app down while it fades out,cwiedel,2026-11-09T12:31:34Z,True,False
+55778,Name energy devices after their entity when a device has several meters,MindFreeze,2026-11-09T08:57:07Z,True,False
+55881,Revert camera ICE server filter and WebRTC-first memory,wendevlin,2026-11-12T13:51:53Z,True,True
+55702,Fix grouped data tables stuttering when scrolling in Safari,cwiedel,2026-11-06T10:31:49Z,True,False
+55877,Move the media browser list item to its own file,wendevlin,2026-11-12T12:26:28Z,True,True
+55880,Update dependency vite to v8.3.7,renovate[bot],2026-11-12T12:24:59Z,True,True
+55864,Add attributes to wrap text in list rows,wendevlin,2026-11-12T11:20:41Z,True,True
+55708,Suggest area icons based on the area name,piitaya,2026-11-12T09:51:13Z,True,True
+55742,Configure remote Bluetooth adapters from the adapters page,geekyboi,2026-11-09T15:10:42Z,True,True
+55873,Update formatjs,renovate[bot],2026-11-12T06:01:22Z,True,True
+55872,Update dependency intl-messageformat to v12.1.5,renovate[bot],2026-11-12T06:01:42Z,True,True
+55874,Update dependency eslint-plugin-import-x to v4.18.1,renovate[bot],2026-11-12T06:16:22Z,True,True
+55812,Show area in ZHA device bindings and neighbors,xblitz,2026-11-11T06:46:06Z,True,True
+55861,Make camera WebRTC streams connect faster and more reliably,wendevlin,2026-11-11T15:35:48Z,True,True
+55852,Allow selecting values in the energy sources table,MindFreeze,2026-11-11T15:07:47Z,True,True
+55859,Point links in a duplicated dashboard at the copy,MindFreeze,2026-11-11T14:15:14Z,True,True
+55856,Show model ID in the devices table when the model is missing,MindFreeze,2026-11-11T14:17:42Z,True,True
+55850,Drop hass from the target details dialog,MindFreeze,2026-11-11T14:21:23Z,True,True
+55853,Drop hass from the state card content,MindFreeze,2026-11-11T14:36:32Z,True,True
+55410,Move energy settings from dialogs to pages,MindFreeze,2026-11-11T14:53:24Z,True,True
+55831,Expose action buttons in list rows to screen readers,wendevlin,2026-11-11T13:26:11Z,True,True
+55570,Migrate the image cropper dialog to cropperjs 2,maartenla,2026-11-11T13:44:02Z,True,True
+55832,Add button to duplicate dashboards,RhochR,2026-11-11T11:25:57Z,True,True
+55836,Translate YAML editor error reasons,MindFreeze,2026-11-11T08:46:19Z,True,True
+55854,Fix lazy context provider error and reconnect handling,MindFreeze,2026-11-11T09:42:50Z,True,True
+55845,Prefer model ID over firmware in integration device rows,lollo0296,2026-11-11T09:59:55Z,True,True
+55855,Drop hass from the target picker,MindFreeze,2026-11-11T10:00:14Z,True,True
+55847,Allow checking off to-do items without a name,cwiedel,2026-11-11T08:08:28Z,True,True
+55835,"Use ""remove"" wording when removing devices",MindFreeze,2026-11-11T08:18:30Z,True,True
+55833,Add default option and icons to the entity type select,piitaya,2026-11-11T08:57:22Z,True,True
+55846,Update dependency @versatiles/style to v9,renovate[bot],2026-11-11T06:15:55Z,True,True
+55843,Update dependency @vvo/tzdb to v6.204.0,renovate[bot],2026-11-11T06:17:16Z,True,True
+55844,Update dependency maplibre-gl to v6.17.0,renovate[bot],2026-11-11T06:25:18Z,True,True
+55828,Send the final media player volume only once,Zedas030,2026-11-10T14:04:47Z,True,True
+55822,End the ZHA permit subscription when the search ends,Zedas030,2026-11-10T13:19:11Z,True,True
+55821,Translate the fold markers in the code editor,Zedas030,2026-11-10T11:45:00Z,True,True
+55813,Allow configurable time format for `timer.finishes_at` in state-display,karwosts,2026-11-10T08:26:28Z,True,True
+55435,Add selection mode with bulk remove to the Marketplace repositories page,DaanVervacke,2026-11-10T13:40:48Z,True,False
+55817,Hold the last value across gaps in history graphs,MindFreeze,2026-11-10T12:53:49Z,True,True
+55825,Update dependency @html-eslint/eslint-plugin to v0.68.0,renovate[bot],2026-11-10T11:53:05Z,True,True
+55819,Pass callWS to entity and device registry update helpers,wendevlin,2026-11-10T09:02:13Z,True,True
+55820,Fix integration icons being clipped into circles on the area page,Markus98,2026-11-10T09:17:23Z,True,True
+55499,Show which integrations use an integration loaded as a dependency,balloob,2026-11-10T09:55:57Z,True,True
+55804,End slider and color wheel interaction when a drag is cancelled,maartenla,2026-11-10T08:59:39Z,True,True
+55803,Only match an OTBR to a Thread network it is part of,agners,2026-11-10T09:00:30Z,True,True
+55718,Fix single-day selection in the date range picker,eliaslecomte,2026-11-10T06:23:22Z,True,True
+55815,Update dependency eslint-plugin-import-x to v4.18.0,renovate[bot],2026-11-10T06:25:56Z,True,True
+55814,Update dependency @vvo/tzdb to v6.203.0,renovate[bot],2026-11-10T06:25:59Z,True,True
+55716,Retry translation fragments after a failed request,jimjaeger,2026-11-10T06:51:59Z,True,True
+55721,Fix config_subentries_flow previews,iluvdata,2026-11-09T10:31:49Z,True,False
+55795,Add design to the AI policy,matthiasdebaat,2026-11-09T19:45:04Z,True,True
+55811,Update tsparticles to v4.5.3,renovate[bot],2026-11-09T19:51:21Z,True,True
+55810,Update dependency serve to v14.2.7,renovate[bot],2026-11-09T19:52:25Z,True,True
+55794,Move the create helper dialog and helper forms to contexts,wendevlin,2026-11-09T19:54:33Z,True,True
+55801,Give automation editor rows a config path,wendevlin,2026-11-09T18:17:35Z,True,True
+55780,Fix stale color and slider jump after quick drag in light color pickers,fresswolf,2026-11-09T15:22:10Z,True,True
+55796,Include disabled helpers in the helpers area filter,maartenla,2026-11-09T15:24:12Z,True,True
+55736,Add a health dialog to config entries,erwindouna,2026-11-09T15:40:05Z,True,True
+55799,Use the Backups menu caption as the backup page title,maartenla,2026-11-09T15:41:10Z,True,True
+55797,Sort device connections by type in device info card,joostlek,2026-11-09T15:58:31Z,True,True
+55610,Let users hide entities from the maintenance page,maartenla,2026-11-09T14:47:17Z,True,True
+55791,Share the base styles with the demo and tidy the launch screen partial,MindFreeze,2026-11-09T13:16:55Z,True,False
+55726,Show YAML editor shortcut in automation and script sidebar menus,cnotin,2026-11-09T12:26:30Z,True,False
+55688,Hide day names in hourly weather forecasts,pszypowicz,2026-11-09T14:00:19Z,True,True
+55692,Check for child devices when building Z-Wave network visualization and ignore.,StoneMonarch,2026-11-09T14:00:44Z,True,True
+55790,Fix Netlify deployment command to include --no-build option,wendevlin,2026-11-09T12:34:50Z,True,False
+55682,Use unsaved name and area when regenerating an entity ID,zweckj,2026-11-09T11:01:11Z,True,False
+55711,"Wrap long text in Z-Wave, Zigbee, Matter and MQTT settings lists",cwiedel,2026-11-09T11:14:16Z,True,False
+55774,Fix masonry cards disappearing during layout updates,neoyarus,2026-11-09T10:28:42Z,True,False
+55629,Add a No area option to the area filter,marcinbauer-ohf,2026-11-09T10:33:18Z,True,False
+55783,Remove ha-list and ha-list-item,wendevlin,2026-11-09T10:36:39Z,True,False
+55670,Keep dialogs on the remaining default-route redirects,maartenla,2026-11-09T10:40:32Z,True,False
+55787,Fix hs color picker position on non-square canvas,fresswolf,2026-11-09T10:46:25Z,True,False
+55762,Don't re-enter dashboard edit mode when going back after leaving it,flixlix,2026-11-09T09:32:40Z,True,False
+55764,Round the volume shown in the siren advanced controls,flixlix,2026-11-09T09:33:47Z,True,False
+55779,Keep semver ranges for peer dependencies,wendevlin,2026-11-09T09:36:50Z,True,False
+55782,Show loading state for automation targets,cnotin,2026-11-09T09:43:05Z,True,False
+55772,Fix entity selection for numeric thresholds,cnotin,2026-11-09T09:45:40Z,True,False
+55785,Fix Netlify deploys with the new workspace package,wendevlin,2026-11-09T10:00:26Z,True,False
+55728,Update dependency @swc/helpers to v0.5.24,renovate[bot],2026-11-09T08:05:08Z,True,False
+55763,Use the suggested value on a required integer slider without data,flixlix,2026-11-09T08:28:30Z,True,False
+55766,Keep a plain value under its choice in the choose selector,flixlix,2026-11-09T08:33:30Z,True,False
+55476,ha-media-player-browse migrate list,silamon,2026-11-09T08:44:04Z,True,False
+55777,Update dependency glob to v14.0.4,renovate[bot],2026-11-09T07:22:42Z,True,False
+55776,Update tsparticles to v4.5.2,renovate[bot],2026-11-09T05:51:59Z,True,False
+55771,Update Playwright,renovate[bot],2026-11-09T05:54:09Z,True,False
+55760,Bump launch-editor from 2.14.1 to 2.14.2,dependabot[bot],2026-11-09T05:54:28Z,True,False
+55759,Bump shell-quote from 1.10.0 to 1.12.0,dependabot[bot],2026-11-09T05:54:44Z,True,False
+55756,Bump fast-uri from 3.1.8 to 3.1.9,dependabot[bot],2026-11-08T18:15:29Z,True,False
+55757,Bump undici from 6.29.0 to 6.29.1,dependabot[bot],2026-11-08T18:15:39Z,True,False
+55758,Bump serialize-javascript from 7.1.0 to 7.1.4,dependabot[bot],2026-11-08T18:16:17Z,True,False
+55754,Update dependency @rslib/core to v1.0.6,renovate[bot],2026-11-08T16:57:36Z,True,False
+55755,Update dependency jsdom to v31,renovate[bot],2026-11-08T16:57:44Z,True,False
+55751,Update dependency vite to v8.3.6,renovate[bot],2026-11-08T09:12:22Z,True,False
+55750,Update pnpm to v12.18.0,renovate[bot],2026-11-08T06:23:52Z,True,False
+55749,Update dependency temporal-polyfill to v1.0.8,renovate[bot],2026-11-08T06:24:06Z,True,False
+55734,Open the battery entity from the device page header,MindFreeze,2026-11-07T12:09:55Z,True,False
+55715,Update dependency @versatiles/style to v8.1.1,renovate[bot],2026-11-07T09:17:47Z,True,False
+55730,Update dependency fullcalendar to v7.1.4,renovate[bot],2026-11-07T09:18:04Z,True,False
+55731,Update dependency temporal-polyfill to v1.0.7,renovate[bot],2026-11-07T08:08:44Z,True,False
+55693,Add Malay (Bahasa Melayu) to the frontend,zubir2k,2026-11-06T09:11:03Z,True,False
+55652,Add experimental @home-assistant/components package,wendevlin,2026-11-06T15:04:13Z,True,False
+55710,Update dependency @rslib/core to v1.0.5,renovate[bot],2026-11-06T15:28:14Z,True,False
+55705,Add My redirect for the action history page,maartenla,2026-11-06T15:36:32Z,True,False
+55675,Let embed entities set their entity registry options,timmo001,2026-11-05T16:26:48Z,True,False
+55676,Fix the max-age of the demo and cast cache headers,timmo001,2026-11-05T17:36:37Z,True,False
+55677,Fix truncated buttons in the voice assistant setup,piitaya,2026-11-05T17:36:58Z,True,False
+55697,Fit narrow chart legends to three rows instead of two,MindFreeze,2026-11-06T08:30:52Z,True,False
+55704,Fix bright card outlines on Shelly Wall Display,wendevlin,2026-11-06T11:06:47Z,True,False
+55533,Individual devices to gas in energy dashboard,Jump-333,2026-11-06T10:00:53Z,True,False
+55661,Fix wrapped flow dialog titles overlapping the subtitle,cwiedel,2026-11-05T20:09:51Z,True,False
+55665,Allow the ESPHome serial proxy URL to be `null`,puddly,2026-11-05T16:08:24Z,True,False
+55701,Add categories and descriptions to the create helper dialog,wendevlin,2026-11-06T12:55:48Z,True,False
+55616,Prevent a double Finish click in the config flow success step,Xyolyp,2026-11-05T06:19:56Z,True,False
+55432,Fix the lit-analyzer error for the ha-button mock in the flow dialog test,Xyolyp,2026-11-02T10:40:09Z,True,False
+55422,Filter the device classes by the chosen unit,Xyolyp,2026-11-05T06:57:20Z,True,False
+55703,Update dependency @rspack/core to v2.3.1,renovate[bot],2026-11-06T10:02:59Z,True,False
+55700,Add icons to the lists on the area page,Markus98,2026-11-06T09:02:04Z,True,False
+55631,Update agents file to mention how to handle CSS on onboarding screens,Copilot,2026-11-06T09:24:59Z,True,False
+55681,Fix form field visibility depending on field order,piitaya,2026-11-06T09:52:26Z,True,False
+55698,Add expand_legend option to the distribution card,MindFreeze,2026-11-06T08:31:23Z,True,False
+55674,Don't show the via device as area in the devices table,wendevlin,2026-11-06T06:16:18Z,True,False
+55694,Update dependency @bundle-stats/plugin-webpack-filter to v4.23.1,renovate[bot],2026-11-06T05:49:46Z,True,False
+55695,Update pnpm to v12.17.0,renovate[bot],2026-11-06T05:50:07Z,True,False
+55685,Update tsparticles to v4.5.1,renovate[bot],2026-11-06T05:50:31Z,True,False
+55684,Update dependency marked to v18.1.3,renovate[bot],2026-11-06T05:50:47Z,True,False
+55683,Google Assistant => Google Home,silamon,2026-11-05T21:17:47Z,True,False
+55680,Update vitest monorepo to v5.1.0,renovate[bot],2026-11-05T18:28:39Z,True,False
+55266,Let users choose buttons or a slider in the fan speed tile card feature,pcan08,2026-11-04T09:36:13Z,True,False
+55667,Update babel monorepo to v8.1.0,renovate[bot],2026-11-05T15:19:22Z,True,False
+55646,Choose the area when creating a helper without a device,MindFreeze,2026-11-05T15:03:48Z,True,False
+55627,Keep dialogs while navigating,TimoPtr,2026-11-05T14:11:49Z,True,False
+55628,Show the new helper after creating it,MindFreeze,2026-11-05T14:23:31Z,True,False
+55668,Update dependency @versatiles/style to v8,renovate[bot],2026-11-05T14:46:37Z,True,False
+55640,Render full dashboards with their tabs in the demo embed,timmo001,2026-11-05T10:59:45Z,True,False
+55639,Render views and dashboard strategies in the demo embed,timmo001,2026-11-05T09:50:03Z,True,True
+55638,"Render sections in the demo embed, with a device registry",timmo001,2026-11-05T09:50:01Z,True,False
+55650,Fix area controls freezing large dashboards,piitaya,2026-11-05T08:44:36Z,True,False
+55635,Label marketplace open issue count as issues and pull requests,joostlek,2026-11-04T15:22:54Z,True,False
+55521,Resolve external statistics in the History panel,alexhass,2026-11-03T08:14:27Z,True,False
+55655,Improve app panel ingress error messages,agners,2026-11-05T12:19:47Z,True,False
+55660,Wrap long text in cloud remote access settings list,javitonino,2026-11-05T12:34:56Z,True,False
+55651,Add history and statistics chart pages to the gallery,piitaya,2026-11-05T10:15:30Z,True,False
+55657,Deploy production when the Demo and Cast workflows are run on master,bramkragten,2026-11-05T10:59:10Z,True,False
+55630,Open the new device or entry after adding an entry from an integration page,MindFreeze,2026-11-05T08:33:56Z,True,False
+55643,Clean up check list item based on mwc-list,silamon,2026-11-05T06:19:19Z,True,False
+55366,"Add device class column, search and filter to entities table",Mr-Hell,2026-11-05T06:26:32Z,True,False
+55644,Update formatjs,renovate[bot],2026-11-05T01:13:35Z,True,False
+55535,Fix onboarding using US customary units when the location is detected,jimjaeger,2026-11-02T07:13:23Z,True,False
+55609,Resolve security and maintenance entities through one helper per page,maartenla,2026-11-04T19:32:37Z,True,False
+55634,Migrate the Cast launcher view picker,wendevlin,2026-11-04T19:46:54Z,True,False
+55626,Use the preloaded Lovelace config again,bramkragten,2026-11-04T19:47:34Z,True,False
+55642,Update dependency @bundle-stats/plugin-webpack-filter to v4.23.0,renovate[bot],2026-11-04T18:13:41Z,True,False
+55633,Update dependency globals to v17.14.0,renovate[bot],2026-11-04T15:20:31Z,True,False
+55621,Offer log download after disabling debug logging,erwindouna,2026-11-04T15:49:29Z,True,False
+55467,onboarding-location migrate list,silamon,2026-11-04T13:39:57Z,True,False
+55624,Refetch the cached lovelace dashboard after it changed elsewhere,bramkragten,2026-11-04T12:53:36Z,True,False
+55622,Match the entity filter in the states tool to the entity column,bramkragten,2026-11-04T12:54:06Z,True,False
+55623,Respect safe area insets on the onboarding page,bgoncal,2026-11-04T12:58:52Z,True,False
+55596,Fix the demo embed for the contributors site,timmo001,2026-11-03T14:49:57Z,True,False
+55615,Add Marketplace download source menu item for the China mirrors,frenck,2026-11-04T09:16:35Z,True,False
+55625,Show a loading skeleton while the card editor loads,wendevlin,2026-11-04T11:22:57Z,True,False
+55567,Add an option to include pre-releases in Marketplace repositories,piitaya,2026-11-04T09:24:07Z,True,False
+55585,Let core work out what target exclusions take out,jpbede,2026-11-04T10:00:42Z,True,False
+55586,Stop recomputing active system domains on every state change in the add element dialog,maartenla,2026-11-03T14:00:46Z,True,False
+55592,Add descriptive aria-labels to picker filter chips,wendevlin,2026-11-04T09:16:46Z,True,False
+55593,Migrate the new automation dialog and zones list,wendevlin,2026-11-04T09:43:25Z,True,False
+55618,Update formatjs,renovate[bot],2026-11-04T06:28:14Z,True,False
+55619,Update formatjs (major),renovate[bot],2026-11-04T06:37:59Z,True,False
+55601,Add segments editor to bar gauge,karwosts,2026-11-03T13:51:26Z,True,False
+55589,WTH: Show when long-lived access tokens were last used,zweckj,2026-11-03T14:10:46Z,True,False
+55561,Add a loading state to the generic picker,timmo001,2026-11-03T14:17:48Z,True,False
+55453,Migrate last checkbox list,silamon,2026-11-03T14:35:52Z,True,False
+55603,Add requested neon map theme,maartenla,2026-11-03T14:39:26Z,True,False
+55600,Add a navigate button to the map overview,maartenla,2026-11-03T14:43:09Z,True,False
+55525,Fix README images and links with a relative path in the Marketplace,alexhass,2026-11-03T09:55:45Z,True,False
+55590,Wrap long descriptions in the entity settings,wendevlin,2026-11-03T08:07:53Z,True,False
+55575,Add segments to gauge UI (and single color select),karwosts,2026-11-03T08:20:37Z,True,False
+55597,Fix Copilot code review failing on the setup steps,wendevlin,2026-11-03T12:20:57Z,True,False
+55598,Bump postcss-selector-parser from 7.1.5 to 7.1.7,dependabot[bot],2026-11-03T12:31:50Z,True,False
+55510,Stretch chip container to fill host so outline matches host shape,joostlek,2026-11-02T07:12:37Z,True,False
+55446,Lock workflow actions with an actions.lock file (universe/changelog),timmo001,2026-11-03T09:17:09Z,True,False
+55548,Add option to combine energy sources of the same type,MindFreeze,2026-11-03T09:48:15Z,True,False
+55565,Reorder dashboard views by dragging their tabs,wendevlin,2026-11-03T08:31:06Z,True,False
+55418,Cluster ZHA devices and adjust colors/icons,puddly,2026-11-03T08:26:49Z,True,False
+55466,dialog-helper-detail migrate list,silamon,2026-11-03T08:34:54Z,True,False
+55571,Leave out README sections marked for the Marketplace to skip,timmo001,2026-11-03T08:37:05Z,True,False
+55588,Update dependency tslib to v2.9.1,renovate[bot],2026-11-03T06:17:07Z,True,False
+55569,Keep chart tooltips inside the window,MindFreeze,2026-11-02T19:36:37Z,True,False
+55582,Update dependency @formatjs/intl-locale to v5.4.1,renovate[bot],2026-11-02T19:39:53Z,True,False
+55403,Add a level filter to the logs page,timmo001,2026-11-02T18:34:58Z,True,False
+55546,Drop detected location details after choosing another place in onboarding,MindFreeze,2026-11-02T16:01:28Z,True,False
+54348,Add embeddable dashboard card components to the demo,balloob,2026-11-02T14:50:20Z,True,False
+55270,Make content width and gutter consistent with tokens,matthiasdebaat,2026-11-02T14:33:48Z,True,False
+55568,Update dependency eslint to v10.14.0,renovate[bot],2026-11-02T15:12:25Z,True,False
+55560,Migrate the remaining static lists to ha-list-base,wendevlin,2026-11-02T15:14:25Z,True,False
+55456,Show skeletons while the system log and older log lines load,timmo001,2026-11-02T10:31:35Z,True,False
+55443,Show a skeleton while the live log loads,erwindouna,2026-11-02T07:10:00Z,True,False
+55515,Link the MCP integration pages to the AI settings,balloob,2026-11-02T09:18:27Z,True,False
+55536,Fix date-only attribute formatting to not shift into other days,karwosts,2026-11-02T06:00:06Z,True,False
+55539,Fix media progress slider on Chromium < 125,tmmueller,2026-11-02T06:02:29Z,True,False
+55542,Seek on slider change in the media control card,tmmueller,2026-11-02T06:05:26Z,True,False
+55549,Shorten the Marketplace description on the settings page,timmo001,2026-11-02T09:05:18Z,True,False
+55552,Use generic picker for install another version,timmo001,2026-11-02T12:46:54Z,True,False
+55553,Limit the more info activity to the 100 most recent entries,piitaya,2026-11-02T10:10:46Z,True,False
+55555,Refactor bulk delete labels,wendevlin,2026-11-02T13:28:08Z,True,False
+55556,Fix picker rows missing the first click after scrolling,wendevlin,2026-11-02T10:32:35Z,True,False
+55557,Show the area first in integration device rows,piitaya,2026-11-02T12:23:07Z,True,False
+55559,Add access risk to the Marketplace warning,zweckj,2026-11-02T12:08:55Z,True,False
+55573,Update dependency @lezer/common to v1.5.5,renovate[bot],2026-11-02T15:55:39Z,True,False
+55402,Show log level counts in the logs integration filter,timmo001,2026-11-02T15:57:41Z,True,False
+55572,Keep the system log skeleton left to right like the list,timmo001,2026-11-02T15:58:32Z,True,False
+55564,Add an accessible name to the to-do panel list pane,maartenla,2026-11-02T14:49:23Z,True,False
+55566,Update formatjs,renovate[bot],2026-11-02T14:51:57Z,True,False
+55558,Escape data URL links in markdown,bramkragten,2026-11-02T13:04:48Z,True,False
+55465,ha-panel-todo migrate list,silamon,2026-11-02T13:31:42Z,True,False
+55493,Use the dark brand icon in state badges when dark mode is on,vulinh1704,2026-11-02T10:40:24Z,True,False
+55277,Hide light brightness handle when brightness is unknown,SridharNeti,2026-11-02T10:13:02Z,True,False
+55507,Severity and segments to the tile card bar gauge,Jump-333,2026-11-02T10:25:22Z,True,False
+55455,Add loading state guidance to the components skill,timmo001,2026-11-02T10:35:46Z,True,False
+55554,Update dependency @versatiles/style to v7.1.0,renovate[bot],2026-11-02T10:40:05Z,True,False
+55492,Wrap media player row controls instead of overflowing narrow cards,vulinh1704,2026-11-02T10:40:18Z,True,False
+55514,Link the integration page to the integration's settings panel,balloob,2026-11-02T10:40:29Z,True,False
+55495,Entity ID format: Clarify usage for both new and restored IDs,NoRi2909,2026-11-02T10:40:13Z,True,False
+55464,dialog-data-table-settings migrate list,silamon,2026-11-02T09:58:17Z,True,False
+55478,ha-scene-editor migrate list,silamon,2026-11-02T09:58:21Z,True,False
+55545,Use the detected time zone in onboarding,MindFreeze,2026-11-02T08:19:45Z,True,False
+55531,Update babel monorepo to v8.0.10,renovate[bot],2026-11-02T06:03:47Z,True,False
+55543,Update pypa/gh-action-pypi-publish action to v1.14.3,renovate[bot],2026-11-02T06:05:05Z,True,False
+55544,Update actions/setup-python action to v7.1.0,renovate[bot],2026-11-02T06:05:22Z,True,False
+55540,Update home-assistant/actions digest to 86d4564,renovate[bot],2026-11-02T05:54:07Z,True,False
+55541,Update github/codeql-action action to v4.39.1,renovate[bot],2026-11-02T05:54:23Z,True,False
+55524,Update dependency @rspack/core to v2.3.0,renovate[bot],2026-11-01T15:07:58Z,True,False
+55518,Update dependency @vvo/tzdb to v6.202.0,renovate[bot],2026-11-01T06:19:44Z,True,False
+55517,Update dependency hls.js to v1.7.4,renovate[bot],2026-11-01T06:19:52Z,True,False
