@@ -1,5 +1,6 @@
 *.DS_STORE
-output/
+code/output/*
+!code/output/report/
 .zoink/
 # Byte-compiled / optimized / DLL files
 __pycache__/
