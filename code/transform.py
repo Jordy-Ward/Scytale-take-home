@@ -1,14 +1,13 @@
 from utils import load_json
 
-
-
-
-
 def transform_pr_data(in_dir="output/extract"):
-    """Build one report row per merged pull request from raw extract data files
+    """Build one report row per merged PR from the raw extract files.
 
     Args:
-        in_dir (str, optional): _description_. Defaults to "output/extract".
+        in_dir (str, optional): Folder containing the extract json files. Defaults to "output/extract".
+
+    Returns:
+        list[dict]: One dict per PR with number, title, author, merge date, CR_Passed and CHECKS_PASSED.
     """
     prs = load_json(f"{in_dir}/pull_requests.json")
     reviews = load_json(f"{in_dir}/reviews.json")
@@ -41,7 +40,17 @@ def transform_pr_data(in_dir="output/extract"):
     return rows
 
 def is_check_passed(name, check_runs, statuses, merged_at):
-    """True if the named check succeeded before the merge, in either CI system."""
+    """Check whether a required check succeeded before the merge, in either CI system.
+
+    Args:
+        name (str): Name of the required check, e.g. "Run tests".
+        check_runs (list[dict]): Check runs for the PR's head commit.
+        statuses (list[dict]): Commit statuses for the PR's head commit.
+        merged_at (str): ISO 8601 timestamp of the merge.
+
+    Returns:
+        bool: True if a matching check run or status succeeded before the merge.
+    """
     for run in check_runs:
         if run["name"] == name and run["conclusion"] == "success" and run["completed_at"] <= merged_at:
             return True
@@ -51,7 +60,15 @@ def is_check_passed(name, check_runs, statuses, merged_at):
     return False
 
 def is_review_passed(reviews, merged_at):
-    """True if at least one human approved the PR before it was merged."""
+    """Check whether at least one human approved the PR before it was merged.
+
+    Args:
+        reviews (list[dict]): All reviews for the PR.
+        merged_at (str): ISO 8601 timestamp of the merge.
+
+    Returns:
+        bool: True if there is an APPROVED review by a non-bot user submitted before the merge.
+    """
     for review in reviews:
         if review["state"] != "APPROVED":
             continue                                  # comments, dismissed, changes requested

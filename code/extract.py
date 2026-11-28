@@ -6,8 +6,10 @@ API_URL = "https://api.github.com"
 MAX_RETRIES = 3
 
 class GitHubClient:
-    """Handle authentication, rate limits and pagination for GitHub REST API
-       Create a reusable http session and add the token to its authorisation headers  
+    """Handles authentication, rate limits, retries and pagination for the GitHub REST API.
+
+    Args:
+        token (str): GitHub personal access token.
     """
     
     def __init__(self, token):
@@ -20,7 +22,7 @@ class GitHubClient:
         
     
     def get(self, url, params=None):
-        """GET a URL, wait and retry if we hit the rate limit. Retries github server if server errors
+        """GET a URL, waiting out rate limits and retrying GitHub server errors (5xx).
 
         Args:
             url (str): URL to send the GET request to.
@@ -54,14 +56,14 @@ class GitHubClient:
             
         
     def paginate(self, url, params=None):
-        """Yield every item across all pages of a list endpoint
+        """Yield every item across all pages of a list endpoint.
 
         Args:
             url (str): URL of the list endpoint to request.
             params (dict, optional): Query parameters for the first page. Defaults to None.
 
-        Returns:
-            Generator: Items from all pages, yielded one at a time.
+        Yields:
+            dict: Items from all pages, one at a time.
         """
         
         while url:
@@ -71,13 +73,13 @@ class GitHubClient:
             params = None
         
 def fetch_merged_prs(client, owner, repo, since, max_prs=None):
-    """Return merged prs as raw json, merged on or after `since`
+    """Return merged PRs (raw JSON) merged on or after `since`.
 
     Args:
-        client (GithubClient): Authenticated client used to request pull requests.
+        client (GitHubClient): Authenticated client used to request pull requests.
         owner (str): GitHub username or organization that owns the repository.
         repo (str): Repository name.
-        since (str): ISO 8601 timestamp; only pull requests merged on or after it are returned.
+        since (str): ISO 8601 timestamp. Only pull requests merged on or after it are returned.
         max_prs (int, optional): Maximum number of pull requests to return. Defaults to None (no limit).
 
     Returns:
@@ -104,15 +106,15 @@ def fetch_merged_prs(client, owner, repo, since, max_prs=None):
 
 
 def extract_pr_data(client, owner, repo, since, max_prs=None, out_dir="output/extract"):
-    """Fetch merged PRs plus their reviews, checks and target branch rules, and save raw JSON
+    """Fetch merged PRs plus their reviews, checks and base branch rules, and save them as raw JSON.
 
     Args:
-        client (_type_): _description_
-        owner (_type_): _description_
-        repo (_type_): _description_
-        since (_type_): _description_
-        max_prs (_type_, optional): _description_. Defaults to None.
-        out_dir (str, optional): _description_. Defaults to "output/extract".
+        client (GitHubClient): Authenticated GitHub client.
+        owner (str): GitHub username or organization that owns the repository.
+        repo (str): Repository name.
+        since (str): ISO 8601 timestamp. Only PRs merged on or after it are included.
+        max_prs (int, optional): Maximum number of PRs to fetch. Defaults to None (no limit).
+        out_dir (str, optional): Folder to save the JSON files in. Defaults to "output/extract".
     """
     prs = fetch_merged_prs(client, owner, repo, since, max_prs)
     print("Merged PRs fetched:", len(prs))
@@ -154,23 +156,25 @@ def extract_pr_data(client, owner, repo, since, max_prs=None, out_dir="output/ex
 
 # helper functions
 def fetch_reviews(client, owner, repo, pr_number):
+    """Return all reviews for one PR."""
     url = f"{API_URL}/repos/{owner}/{repo}/pulls/{pr_number}/reviews"
     resp = client.get(url, params={"per_page": 100})
     return resp.json()
 
 def fetch_check_runs(client, owner, repo, sha):
+    """Return all check runs for one commit."""
     url = f"{API_URL}/repos/{owner}/{repo}/commits/{sha}/check-runs"
     resp = client.get(url, params={"per_page": 100})
     return resp.json()["check_runs"]
 
 def fetch_statuses(client, owner, repo, sha):
-    """Return commit statuses (the older CI reporting system) for one commit."""
+    """Return commit statuses. the older CI reporting system for one commit."""
     url = f"{API_URL}/repos/{owner}/{repo}/commits/{sha}/status"
     resp = client.get(url, params={"per_page": 100})
     return resp.json()["statuses"]
 
 def fetch_branch(client, owner, repo, branch):
-    """Return a branch's details, including its protection rules (required checks)."""
+    """Return a branch's details, including its protection rules. Required checks"""
     url = f"{API_URL}/repos/{owner}/{repo}/branches/{branch}"
     return client.get(url).json()
 
